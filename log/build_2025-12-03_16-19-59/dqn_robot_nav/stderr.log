@@ -1,0 +1,5 @@
+  File "/home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/lib/python3.10/site-packages/dqn_robot_nav/environment.py", line 145
+    """Check if robot has collided with obstacle"""
+       ^^^^^
+SyntaxError: invalid syntax
+

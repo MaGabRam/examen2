@@ -1,0 +1,45 @@
+[2.468s] Invoking command in '/home/mariel/Documents/robotica/dqn_navigation_ws/src/dqn_robot_nav': PYTHONPATH=/home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/dqn_robot_nav build --build-base /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/build install --record /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/install.log --single-version-externally-managed install_data
+[3.191s] running egg_info
+[3.193s] creating ../../build/dqn_robot_nav/dqn_robot_nav.egg-info
+[3.194s] writing ../../build/dqn_robot_nav/dqn_robot_nav.egg-info/PKG-INFO
+[3.194s] writing dependency_links to ../../build/dqn_robot_nav/dqn_robot_nav.egg-info/dependency_links.txt
+[3.195s] writing entry points to ../../build/dqn_robot_nav/dqn_robot_nav.egg-info/entry_points.txt
+[3.195s] writing requirements to ../../build/dqn_robot_nav/dqn_robot_nav.egg-info/requires.txt
+[3.195s] writing top-level names to ../../build/dqn_robot_nav/dqn_robot_nav.egg-info/top_level.txt
+[3.195s] writing manifest file '../../build/dqn_robot_nav/dqn_robot_nav.egg-info/SOURCES.txt'
+[3.198s] reading manifest file '../../build/dqn_robot_nav/dqn_robot_nav.egg-info/SOURCES.txt'
+[3.200s] writing manifest file '../../build/dqn_robot_nav/dqn_robot_nav.egg-info/SOURCES.txt'
+[3.200s] running build
+[3.200s] running build_py
+[3.201s] creating /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/build
+[3.201s] creating /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/build/lib
+[3.201s] creating /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/build/lib/dqn_robot_nav
+[3.202s] copying dqn_robot_nav/train_node.py -> /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/build/lib/dqn_robot_nav
+[3.202s] copying dqn_robot_nav/dqn_agent.py -> /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/build/lib/dqn_robot_nav
+[3.202s] copying dqn_robot_nav/__init__.py -> /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/build/lib/dqn_robot_nav
+[3.202s] copying dqn_robot_nav/environment.py -> /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/build/lib/dqn_robot_nav
+[3.203s] copying dqn_robot_nav/state_processor.py -> /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/build/lib/dqn_robot_nav
+[3.203s] running install
+[3.203s] running install_lib
+[3.204s] creating /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/lib/python3.10/site-packages/dqn_robot_nav
+[3.204s] copying /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/build/lib/dqn_robot_nav/train_node.py -> /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/lib/python3.10/site-packages/dqn_robot_nav
+[3.204s] copying /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/build/lib/dqn_robot_nav/dqn_agent.py -> /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/lib/python3.10/site-packages/dqn_robot_nav
+[3.205s] copying /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/build/lib/dqn_robot_nav/__init__.py -> /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/lib/python3.10/site-packages/dqn_robot_nav
+[3.205s] copying /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/build/lib/dqn_robot_nav/environment.py -> /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/lib/python3.10/site-packages/dqn_robot_nav
+[3.205s] copying /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/build/lib/dqn_robot_nav/state_processor.py -> /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/lib/python3.10/site-packages/dqn_robot_nav
+[3.206s] byte-compiling /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/lib/python3.10/site-packages/dqn_robot_nav/train_node.py to train_node.cpython-310.pyc
+[3.210s] byte-compiling /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/lib/python3.10/site-packages/dqn_robot_nav/dqn_agent.py to dqn_agent.cpython-310.pyc
+[3.212s] byte-compiling /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/lib/python3.10/site-packages/dqn_robot_nav/__init__.py to __init__.cpython-310.pyc
+[3.212s] byte-compiling /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/lib/python3.10/site-packages/dqn_robot_nav/environment.py to environment.cpython-310.pyc
+[3.215s] byte-compiling /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/lib/python3.10/site-packages/dqn_robot_nav/state_processor.py to state_processor.cpython-310.pyc
+[3.216s] running install_data
+[3.217s] creating /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/share/ament_index
+[3.217s] creating /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/share/ament_index/resource_index
+[3.217s] creating /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/share/ament_index/resource_index/packages
+[3.217s] copying resource/dqn_robot_nav -> /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/share/ament_index/resource_index/packages
+[3.218s] copying package.xml -> /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/share/dqn_robot_nav
+[3.218s] running install_egg_info
+[3.222s] Copying ../../build/dqn_robot_nav/dqn_robot_nav.egg-info to /home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/lib/python3.10/site-packages/dqn_robot_nav-0.0.0-py3.10.egg-info
+[3.224s] running install_scripts
+[3.273s] writing list of installed files to '/home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/install.log'
+[3.326s] Invoked command in '/home/mariel/Documents/robotica/dqn_navigation_ws/src/dqn_robot_nav' returned '0': PYTHONPATH=/home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mariel/Documents/robotica/dqn_navigation_ws/install/dqn_robot_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/dqn_robot_nav build --build-base /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/build install --record /home/mariel/Documents/robotica/dqn_navigation_ws/build/dqn_robot_nav/install.log --single-version-externally-managed install_data
